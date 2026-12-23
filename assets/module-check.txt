@@ -1,0 +1,10 @@
+font-faces = 2
+woff2 data URLs = 2
+css bytes = 139787
+dead lexical selector removed = true
+conversation-scroll removed = true
+composer card var removed = true
+block bidi rule present = true
+placeholder mirrored insets = true
+table breakout untouched = true
+slot registration = shell.overlay/rtl-fa-persian-chat

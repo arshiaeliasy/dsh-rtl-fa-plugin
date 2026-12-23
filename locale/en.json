@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Persian chat font (RTL)",
+    "description": "Applies a bundled Vazirmatn font and right-to-left reading order to the chat transcript and the message composer, and nothing else: menus, panels, sidebars and settings keep the host font and layout. Each paragraph infers its own direction, so Persian text starts at the right while an English message in the same chat still starts at the left; chat code blocks and inline code stay left-to-right. Vazirmatn Regular and Bold are embedded in the plugin, so no network access or OS font install is needed, and the font follows Settings → General → Font size. It activates as soon as it is enabled; disable or remove it in Plugins to return the chat to the host font. It styles the chat through the host's own DOM hooks, so a future host rename of those hooks can leave the chat unstyled rather than broken.",
+    "detail": "docs/DETAIL.md"
+  }
+}

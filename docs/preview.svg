@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Two chat messages and a composer: Persian message bubbles align to the right, an English reply aligns to the left">
+  <rect width="640" height="300" fill="#101418"/>
+
+  <!-- Persian message: starts at the right edge -->
+  <rect x="372" y="40" width="216" height="34" rx="17" fill="#1f6f63"/>
+  <rect x="412" y="53" width="158" height="8" rx="4" fill="#d8efe7"/>
+  <rect x="372" y="82" width="150" height="34" rx="17" fill="#1f6f63"/>
+  <rect x="430" y="95" width="92" height="8" rx="4" fill="#d8efe7"/>
+
+  <!-- English reply: starts at the left edge -->
+  <rect x="52" y="150" width="168" height="8" rx="4" fill="#c9d3dd"/>
+  <rect x="52" y="168" width="126" height="8" rx="4" fill="#c9d3dd"/>
+
+  <!-- Composer with a right-aligned placeholder line -->
+  <rect x="52" y="216" width="536" height="52" rx="24" fill="none" stroke="#39424e" stroke-width="1.5"/>
+  <rect x="420" y="237" width="144" height="9" rx="4.5" fill="#8fa0b1"/>
+  <circle cx="84" cy="242" r="9" fill="none" stroke="#39424e" stroke-width="1.5"/>
+
+  <!-- Inferred RTL direction marker -->
+  <path d="M592 208H548m0 0 8-8m-8 8 8 8" fill="none" stroke="#2f7d6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,1 @@
+![Persian message bubbles aligned to the right in Vazirmatn, an English reply aligned to the left, and a right-aligned composer placeholder](preview.svg)

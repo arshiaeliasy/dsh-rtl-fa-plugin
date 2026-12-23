@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Persian chat text">
+  <defs>
+    <linearGradient id="dshfa-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f7d6b"/>
+      <stop offset="1" stop-color="#174a52"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="15" fill="url(#dshfa-bg)"/>
+  <path d="M20 44c0-12 4-19 11-19 5 0 8 3 8 8 0 4-2 7-6 7-3 0-5-2-5-4" fill="none" stroke="#f4f1e8" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="45" cy="18" r="2.6" fill="#f4f1e8"/>
+  <path d="M44 47H26m0 0 6-6m-6 6 6 6" fill="none" stroke="#f4f1e8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,3 @@
+- insert:
+    - id: local-rtl-fa
+      name: '@local/dsh-rtl-fa'
